@@ -1,0 +1,1 @@
+Gabyface910 is not responsible for rudeness or rash behavior from Eliza models not created by Gabyface910.
