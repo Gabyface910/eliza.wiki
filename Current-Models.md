@@ -1,6 +1,15 @@
+## List of models
+| Name | Parameters | Release Date | Current Status |
+| --- | --- | --- | --- |
+| Eliza Core 2 | N/A | 4/20/2026 | Active |
+| `eliza-2-0.000000011b` | 11 | 4/20/2026 | Archived but accessible |
+| `eliza-2-0.000000012b` | 12 | 4/21/2026 | Unavailable for use; deleted |
+| `eliza-2-0.000000048b` | 48 | 4/21/2026 | Active |
 ## Eliza Core 2
 Eliza Core 2 is the software to run .elz models locally.
 It is useless on its own.
+
+It was created on April 20, 2026.
 ## Eliza 2 0.000000011B
 The first version of Eliza, it is a contender for the smallest AI model. Clocking in at a whopping **eleven parameters**, it is suited to meet your needs.
 
