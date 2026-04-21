@@ -19,4 +19,6 @@ Y'all might want a resource on how to make a model. I've provided a sample below
   ]
 }
 ```
+---
 So... that's all! Make sure you tag it as `.elz` code, otherwise Eliza Core won't recognize it.
+Get your model featured [here](https://github.com/Gabyface910/eliza/discussions/1).
