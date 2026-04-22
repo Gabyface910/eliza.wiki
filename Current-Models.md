@@ -5,7 +5,7 @@
 | `eliza-2-0.000000011b` | 11 | 4/20/2026 | Archived but accessible |
 | `eliza-2-0.000000012b` | 12 | 4/21/2026 | Unavailable for use; deleted |
 | `eliza-2-0.000000048b` | 48 | 4/21/2026 | Archived; available as `eliza-2-48` |
-| `eliza-2-0.000000037b` | 37 | 4/21/2026 | Active and default model |
+| `eliza-2-0.000000037b-smart` | 37 | 4/21/2026 | Active and default model |
 ## Eliza Core 2
 Eliza Core 2 is the software to run .elz models locally.
 It is useless on its own.
@@ -26,7 +26,7 @@ Eliza is back with **436% the POWER** of the original! Check it out now.
 
 You can find this model in `eliza/models/eliza-2-48.elz`
 This model was created on April 21, 2026.
-## Eliza 2 0.000000037b
+## Eliza 2 0.000000037b Smart
 Lightweight but versatile, the next generation of Eliza is here! Eliza is now 25% more lightweight, but got a whole lot of intellect!
 
 This model was created on April 21, 2026.
