@@ -2,7 +2,7 @@
 | Name | Parameters | Release Date | Current Status |
 | --- | --- | --- | --- |
 | Eliza Core 2 | N/A | 4/20/2026 | Active |
-| `eliza-2-0.000000011b` | 11 | 4/20/2026 | Archived but accessible |
+| `eliza-2-0.000000011b` | 11 | 4/20/2026 | Archived; available as `eliza-2-v1` |
 | `eliza-2-0.000000012b` | 12 | 4/21/2026 | Unavailable for use; deleted |
 | `eliza-2-0.000000048b` | 48 | 4/21/2026 | Archived; available as `eliza-2-48` |
 | `eliza-2-0.000000037b-smart` | 37 | 4/21/2026 | Active and default model |
